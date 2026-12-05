@@ -61,7 +61,7 @@ more hands-on action to maintain from my side.
 ## Generation Progress
 
 A secondary line of the business I've been focused on is building my own
-generation capacity, to compliment the retail sales.
+generation capacity, to complement the retail sales.
 
 For my first 10 kW of generation, my loan has fallen apart, and in one of the
 most frustrating ways possible. In short, it was a municipal loan program that

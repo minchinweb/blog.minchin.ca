@@ -89,7 +89,7 @@ cross-posting these updates there!
 ## Generation Progress
 
 A secondary line of the business I've been focused on is building my own
-generation capacity, to compliment the retail sales.
+generation capacity, to complement the retail sales.
 
 <!-- PELICAN_BEGIN_SUMMARY -->
 Most of this past month has been spent working on getting more generation

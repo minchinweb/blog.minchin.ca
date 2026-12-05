@@ -40,6 +40,8 @@ Our pricing for July:
 | 3 year Fixed          | 8.19 &cent;/kWh | <i class="fa-solid fa-arrow-up"></i>    |    $3.89/GJ | <i class="fa-solid fa-arrow-right"></i> |
 | 5 year Fixed          | 9.39 &cent;/kWh | <i class="fa-solid fa-arrow-up"></i>    |    $3.89/GJ | <i class="fa-solid fa-arrow-down"></i>  |
 
+<a id="june-pricing"></a>
+
 Our pricing for June:
 
 | Term                  |     Electricity | Trend                                  | Natural Gas | Trend                                   |
@@ -67,7 +69,7 @@ improve this.
 ## Generation Progress
 
 A secondary line of the business I've been focused on is building my own
-generation capacity, to compliment the retail sales.
+generation capacity, to complement the retail sales.
 
 For my first 10 kW of generation, I has originally hoping to have it installed
 over three month ago (i.e. when the ground un-froze). Instead, the loan has

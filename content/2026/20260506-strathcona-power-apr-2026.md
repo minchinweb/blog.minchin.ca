@@ -67,7 +67,7 @@ are from these blog posts. I would like to improve both.
 ## Generation Progress
 
 A secondary line of the business I've been focused on is building my own
-generation capacity, to compliment the retail sales.
+generation capacity, to complement the retail sales.
 
 For my first 10 kW of generation, I has originally hoping to have it installed
 over a month ago (i.e. when the ground un-froze). Instead, the loan has come

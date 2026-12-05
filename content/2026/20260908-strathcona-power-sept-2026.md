@@ -55,7 +55,7 @@ But it is promising and exciting to have something that legitamately works!
 ## Generation Progress
 
 A secondary line of the business I've been focused on is building my own
-generation capacity, to compliment the retail sales.
+generation capacity, to complement the retail sales.
 
 For my first 10 kW of generation, I've started the physical install. Permits
 (with the City) have been a bit of a gong show, with them being cancelled and
